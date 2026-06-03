@@ -1,1 +1,3 @@
 I am a new file.
+
+I was created in the new branch.
